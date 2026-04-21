@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Classroom System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Classroom System</h1>
+
+    <div class="section">
+      <h2>Login</h2>
+      <input type="text" id="username" placeholder="Enter Username" />
+      <input type="password" id="password" placeholder="Enter Password" />
+      <button onclick="login()">Login</button>
+      <p id="loginMsg"></p>
+    </div>
+
+    <div id="dashboard" class="hidden">
+      <h2>Dashboard</h2>
+
+      <div class="cards">
+        <div class="card">Total Students: <span id="totalStudents">5</span></div>
+        <div class="card">Present: <span id="presentCount">0</span></div>
+        <div class="card">Absent: <span id="absentCount">0</span></div>
+      </div>
+
+      <div class="section">
+        <h3>Attendance</h3>
+        <ul id="studentList"></ul>
+      </div>
+
+      <div class="section">
+        <h3>Timetable</h3>
+        <table>
+          <tr>
+            <th>Time</th>
+            <th>Subject</th>
+          </tr>
+          <tr>
+            <td>9:00 AM - 10:00 AM</td>
+            <td>Maths</td>
+          </tr>
+          <tr>
+            <td>10:00 AM - 11:00 AM</td>
+            <td>Physics</td>
+          </tr>
+          <tr>
+            <td>11:15 AM - 12:15 PM</td>
+            <td>Electronics</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="section">
+        <h3>Assignments</h3>
+        <input type="text" id="assignmentInput" placeholder="Enter assignment" />
+        <button onclick="addAssignment()">Add Assignment</button>
+        <ul id="assignmentList"></ul>
+      </div>
+
+      <div class="section">
+        <h3>Power Control</h3>
+        <button onclick="toggleDevice('Light')">Toggle Light</button>
+        <button onclick="toggleDevice('Fan')">Toggle Fan</button>
+        <button onclick="toggleDevice('Projector')">Toggle Projector</button>
+        <p id="deviceStatus">No device action yet.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
